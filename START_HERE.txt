@@ -1,0 +1,268 @@
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                                                                              ║
+║                   🤖 AI-DRIVEN STOCK & CRYPTO ANALYST                        ║
+║                                                                              ║
+║                  Real-time Market Monitoring with AI/ML                      ║
+║                                                                              ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│                          🚀 QUICK START (3 STEPS)                            │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+  STEP 1: Install Dependencies
+  ────────────────────────────────────────────────────────────────────────────
+  pip install -r requirements.txt
+
+
+  STEP 2: Configure (Optional - works without API keys)
+  ────────────────────────────────────────────────────────────────────────────
+  cp .env.example .env
+  # Edit .env with your API keys (optional)
+
+
+  STEP 3: Launch Dashboard
+  ────────────────────────────────────────────────────────────────────────────
+  python main.py --mode dashboard
+
+  OR use quick start scripts:
+    Windows: run.bat
+    Linux/Mac: ./run.sh
+
+  Then open: http://localhost:8050
+
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│                          📚 DOCUMENTATION GUIDE                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+  🌟 NEW USERS START HERE:
+  ────────────────────────────────────────────────────────────────────────────
+  1. WELCOME.md          ⭐ Read this first! Quick start & learning path
+  2. SETUP_GUIDE.md      🛠️ Detailed installation instructions
+  3. QUICK_REFERENCE.md  ⚡ Common commands and quick tips
+
+
+  📖 EXPLORE FEATURES:
+  ────────────────────────────────────────────────────────────────────────────
+  4. README.md           📄 Main documentation & overview
+  5. FEATURES.md         🎨 Detailed feature documentation
+  6. example_usage.py    💡 Code examples and demonstrations
+
+
+  🏗️ TECHNICAL DETAILS:
+  ────────────────────────────────────────────────────────────────────────────
+  7. ARCHITECTURE.md     🏛️ System architecture & design
+  8. PROJECT_SUMMARY.md  🎯 Complete project overview
+  9. CHANGELOG.md        📝 Version history & roadmap
+
+
+  🔍 FIND ANYTHING:
+  ────────────────────────────────────────────────────────────────────────────
+  10. INDEX.md           📚 Complete documentation index
+
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│                          ✨ KEY FEATURES                                     │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+  🔍 ANOMALY DETECTION
+     • Isolation Forest + LSTM Autoencoder
+     • Real-time anomaly scoring
+     • Early warning system
+
+  🔮 PRICE PREDICTION
+     • LSTM neural networks
+     • 7-day forecasts
+     • Confidence scoring
+
+  💭 SENTIMENT ANALYSIS
+     • Twitter, Reddit, News
+     • Multi-source aggregation
+     • Bullish/Bearish classification
+
+  💼 PORTFOLIO MANAGEMENT
+     • Position tracking
+     • P&L calculation
+     • Risk metrics
+
+  🎮 STRATEGY SIMULATION
+     • Momentum, Mean Reversion, Breakout
+     • Performance metrics
+     • Backtesting
+
+  📊 INTERACTIVE DASHBOARD
+     • Real-time monitoring
+     • Multiple charts
+     • Alert system
+
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│                          🎯 USAGE MODES                                      │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+  MODE 1: Interactive Dashboard (Recommended)
+  ────────────────────────────────────────────────────────────────────────────
+  python main.py --mode dashboard
+
+  • Visual interface
+  • Real-time updates
+  • Multiple charts
+  • Alert notifications
+
+
+  MODE 2: Symbol Analysis
+  ────────────────────────────────────────────────────────────────────────────
+  python main.py --mode analyze --symbol AAPL --type stock
+  python main.py --mode analyze --symbol BTC --type crypto
+
+  • Detailed analysis
+  • AI insights
+  • Predictions
+  • Sentiment
+
+
+  MODE 3: Strategy Simulation
+  ────────────────────────────────────────────────────────────────────────────
+  python main.py --mode simulate
+
+  • Backtest strategies
+  • Compare performance
+  • Optimize approach
+
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│                          💡 EXAMPLE OUTPUT                                   │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+  ============================================================
+  Analyzing AAPL (STOCK)
+  ============================================================
+
+  📊 Collecting market data...
+  ✓ Collected 90 data points
+
+  💰 Current Price: $178.45
+  📈 24h Change: +2.34%
+  📊 Volume: 52,847,392
+
+  🔍 Detecting anomalies...
+  ✓ Anomaly Score: 0.23
+  ✓ No significant anomalies detected
+
+  🔮 Generating price predictions...
+  ✓ Prediction Confidence: 72.3%
+  📊 7-day forecast:
+     Day 1: $179.23 (+0.44%)
+     Day 2: $180.12 (+0.94%)
+     ...
+
+  💭 Analyzing market sentiment...
+  ✓ Overall Sentiment: +0.35 (BULLISH)
+
+  💡 AI Insights:
+     • 📊 Volume on AAPL up 22% above average
+     • 😊 Strong positive sentiment. Market mood is bullish.
+     • 🔮 Model predicts 3.2% increase over next 7 days.
+
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│                          🎓 LEARNING PATH                                    │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+  BEGINNER (30 minutes)
+  ────────────────────────────────────────────────────────────────────────────
+  1. Read WELCOME.md
+  2. Install dependencies
+  3. Launch dashboard
+  4. Explore interface
+
+
+  INTERMEDIATE (1 hour)
+  ────────────────────────────────────────────────────────────────────────────
+  1. Run analysis mode
+  2. Review AI insights
+  3. Test strategies
+  4. Read FEATURES.md
+
+
+  ADVANCED (2+ hours)
+  ────────────────────────────────────────────────────────────────────────────
+  1. Study ARCHITECTURE.md
+  2. Review source code
+  3. Customize config.py
+  4. Build custom strategies
+
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│                          ⚠️ IMPORTANT NOTES                                  │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+  ⚠️  NOT FINANCIAL ADVICE
+      This is an educational tool. Always do your own research and consult
+      financial advisors before making investment decisions.
+
+  🔒 PROTECT YOUR API KEYS
+      Never share your .env file. Use read-only API keys when possible.
+
+  📊 UNDERSTAND LIMITATIONS
+      Past performance does not guarantee future results. Markets are
+      unpredictable. Always manage your risk.
+
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│                          🆘 NEED HELP?                                       │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+  Installation Issues?    → SETUP_GUIDE.md
+  How to use features?    → FEATURES.md
+  Quick commands?         → QUICK_REFERENCE.md
+  Technical details?      → ARCHITECTURE.md
+  Error messages?         → Check logs/ directory
+
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│                          🎁 WHAT'S INCLUDED                                  │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+  ✅ 7 ML/AI Models
+  ✅ 3 Trading Strategies
+  ✅ 5+ Data Sources
+  ✅ Interactive Dashboard
+  ✅ 10 Documentation Files
+  ✅ Complete Source Code
+  ✅ Example Scripts
+  ✅ Quick Start Scripts
+
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│                          🚀 READY TO START?                                  │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+  LAUNCH COMMAND:
+  ────────────────────────────────────────────────────────────────────────────
+  python main.py --mode dashboard
+
+
+  OR USE QUICK START:
+  ────────────────────────────────────────────────────────────────────────────
+  Windows:    run.bat
+  Linux/Mac:  ./run.sh
+
+
+  THEN OPEN YOUR BROWSER:
+  ────────────────────────────────────────────────────────────────────────────
+  http://localhost:8050
+
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                                                                              ║
+║                          🎉 HAPPY TRADING! 📈🚀                              ║
+║                                                                              ║
+║              Built with ❤️ using Python, TensorFlow & ML                     ║
+║                                                                              ║
+║                         Version 1.0.0 | Nov 2025                            ║
+║                                                                              ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
